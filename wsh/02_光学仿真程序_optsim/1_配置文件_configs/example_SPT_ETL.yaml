@@ -1,4 +1,4 @@
-# 例子：ITO / SPT / PM6:Y6 / ETL / Al，ETL = 无、SPT 5 nm、SPT 8 nm
+# 例子：ITO / SPT / PM6:Y6 / ETL / Al，ETL = 无、SPT 5 / 8 / 10 / 20 / 50 nm
 # 运行：python optsim.py 1_配置文件_configs/example_SPT_ETL.yaml
 output: ../../01_SPT-ETL光学仿真结果   # 相对 5_输出结果_results/，即写到 wsh/01_SPT-ETL光学仿真结果
 
@@ -16,6 +16,9 @@ groups:
   - {name: "w/o ETL",  set: {ETL: 0}}
   - {name: "SPT 5 nm", set: {ETL: 5}}
   - {name: "SPT 8 nm", set: {ETL: 8}}
+  - {name: "SPT 10 nm", set: {ETL: 10}}
+  - {name: "SPT 20 nm", set: {ETL: 20}}
+  - {name: "SPT 50 nm", set: {ETL: 50}}
 
 plot:
   map_wavelengths: [500, 600, 800]
@@ -26,5 +29,5 @@ sweep:
 
 sweep2d:
   group: "SPT 5 nm"
-  x: {layer: ETL,    range: [0, 20, 1]}
+  x: {layer: ETL,    range: [0, 50, 2]}
   y: {layer: Active, range: [60, 200, 10]}

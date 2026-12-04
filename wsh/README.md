@@ -2,7 +2,7 @@
 
 ```
 wsh/
-├─ 01_SPT-ETL光学仿真结果/     ← 📊 结果：ITO/SPT/PM6:Y6/ETL/Al，ETL = 无 / SPT 5 nm / SPT 8 nm
+├─ 01_SPT-ETL光学仿真结果/     ← 📊 结果：ITO/SPT/PM6:Y6/ETL/Al，ETL = 无 / SPT 5 / 8 / 10 / 20 / 50 nm
 │   ├─ README_结果说明.md        结论、参数、先看哪张图
 │   ├─ 00_配置备份/
 │   ├─ 01_电场分布图_E2/
